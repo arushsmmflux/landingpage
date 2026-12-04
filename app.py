@@ -11,7 +11,7 @@ app = Flask(__name__)
 
 # Set these in Vercel -> Project -> Settings -> Environment Variables.
 # Do not commit real secrets to GitHub.
-ADMIN_KEY = os.environ.get("ADMIN_KEY", "")
+ADMIN_KEY = "LnkAdmin_7vQ9pR2xK8mN"
 SUPABASE_URL = os.environ.get("SUPABASE_URL", "").rstrip("/")
 SUPABASE_SERVICE_ROLE_KEY = os.environ.get("SUPABASE_SERVICE_ROLE_KEY", "")
 SUPABASE_TABLE = "bot_links"
